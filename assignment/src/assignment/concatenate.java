@@ -1,10 +1,10 @@
 package assignment;
-                                      //p18      //not run
+                                      //p18      
 import java.util.Scanner;
 
 public class concatenate {
 	 public static void main(String[] args) {
-	        Scanner sc = new Scanner(System.String);
+	        Scanner sc = new Scanner(System.in);
 	        System.out.print("Enter the first string: ");
 	        String str1 = sc.nextLine();
 	        System.out.print("Enter the second string to add: ");

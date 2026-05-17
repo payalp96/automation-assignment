@@ -1,6 +1,6 @@
 package assignment;
 
-public class program26 {                //p26      not run
+public class program26 {                //p26      
 	
 	public static void main(String[] args) {
         int[] sourceArray = {10, 20, 30, 40, 50};
@@ -16,4 +16,4 @@ public class program26 {                //p26      not run
     }
 }
 
-}
+

@@ -1,6 +1,6 @@
 package assignment;
 
-class MyThread extends Thread {         //p22   not run
+class MyThread1 extends Thread {         //p22   
     
     
     @Override
@@ -12,7 +12,7 @@ class MyThread extends Thread {         //p22   not run
 public class program22 {
 	public static void main(String[] args) {
         
-        MyThread t1 = new MyThread();
+        MyThread1 t1 = new MyThread1();
 
         
         t1.start();
