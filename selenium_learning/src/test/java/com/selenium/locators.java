@@ -3,19 +3,19 @@ import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 
-import driverconnection.driverconnection;
+import testconnection.driverconnection;
 
 public class locators {
-	public static void main(string[] Args)
+	public static void main(String[] Args)
 	{
-		String url="https://www.facebook.com/;"
-		WebDriver driver=driverconnection.getdriver(url);
+		String url="http://www.facebook.com";
+		WebDriver driver= driverconnection.getdriver(url);
 		
-		WebElement emailele=driver.findElement(By.name("email"));
-		emailele.sendKeys("selenium@gmail.com");
+		WebElement emailEle=driver.findElement(By.name("email"));
+		emailEle.sendKeys("selenium@gmail.com");
 		
-		webelemet passele=driver.findElement(By.name("pass"));
-		passele.sendkeys("selenium@123");
+		WebElement passEle=driver.findElement(By.name("pass"));
+		passEle.sendKeys("selenium@123");
 		
 	}
 }
