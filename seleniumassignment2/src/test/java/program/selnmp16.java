@@ -1,8 +1,13 @@
+package program;
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.chrome.ChromeDriver;
 import java.time.Duration;
+import org.testng.Assert;
+import org.testng.annotations.AfterTest;
+import org.testng.annotations.BeforeTest;
+import org.testng.annotations.Test;
 
 public class selnmp16 {
 	  WebDriver driver;
@@ -22,7 +27,7 @@ public class selnmp16 {
 	    }
 	    
 	    @Test
-	    public void testGmailLogin() {
+	    public void testGmailLogin()  throws InterruptedException {
 	    
 	        WebElement emailField = driver.findElement(By.id("identifierId"));
 	        
@@ -32,11 +37,15 @@ public class selnmp16 {
 	    
 	        driver.findElement(By.id("identifierNext")).click();
 	        
+	        Thread.sleep(3000); 
+	        
 	     
 	        String expectedTitle = "Gmail";
 	        String actualTitle = driver.getTitle();
-	        Assert.assertTrue(actualTitle.contains(expectedTitle), "Title match failed!");
+	        Assert.assertTrue(actualTitle.contains(expectedTitle), "Title match failed! Actual title was: " + actualTitle);
 	    }
+
+	    
 	    @AfterTest
 	    public void teardown() {
 	     

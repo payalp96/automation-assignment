@@ -1,11 +1,13 @@
-
-
-
+package program;
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.chrome.ChromeDriver;
 import java.time.Duration;
+import org.testng.annotations.BeforeMethod;
+import org.testng.annotations.AfterMethod;
+import org.testng.annotations.Test;
+
 
 public class selnm13 {
 	private WebDriver driver;
@@ -19,7 +21,7 @@ public class selnm13 {
         driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
         driver.manage().window().maximize();
     }
-    @Test(dataProvider = "", groups = { "" })
+    @Test
     public void testGmailLogin() {
         
         driver.get("https://google.com");

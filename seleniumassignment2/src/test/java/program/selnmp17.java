@@ -1,6 +1,11 @@
+package program;
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
+import org.testng.annotations.BeforeMethod;
+import org.testng.annotations.Test;
+import org.testng.annotations.DataProvider;
+import org.testng.annotations.AfterMethod;
 
 
 
@@ -20,13 +25,14 @@ public class selnmp17 {
 	    @Test(dataProvider = "loginData")
 	    public void testFacebookLogin(String email, String password) {
 	     
-	        driver.findElement(By.id("email")).sendKeys(email);
-	        
+	    	 driver.findElement(By.id("email")).clear();
+	         driver.findElement(By.id("email")).sendKeys(email);
+	         
+	         driver.findElement(By.id("pass")).clear();
+	         driver.findElement(By.id("pass")).sendKeys(password);
+	         
 	       
-	        driver.findElement(By.id("pass")).sendKeys(password);
-	        
-	      
-	        driver.findElement(By.name("login")).click();
+	         driver.findElement(By.name("login")).click();
 	    }
 	    @DataProvider(name = "loginData")
 	    public Object[][] getData() {

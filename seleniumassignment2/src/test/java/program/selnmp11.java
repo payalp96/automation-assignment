@@ -1,3 +1,4 @@
+package program;
 import org.junit.jupiter.api.Test;
 import java.time.Duration;
 import java.util.List;

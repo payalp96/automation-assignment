@@ -1,4 +1,4 @@
-package com.automation.tests;
+package program;
 
 import io.github.bonigarcia.wdm.WebDriverManager;
 import org.openqa.selenium.By;
@@ -36,11 +36,17 @@ public class selnmp15 {
         driver.findElement(By.id("pass")).sendKeys("your_password123");
         
      
-        driver.findElement(By.name("login")).click();
+        driver.findElement(By.id("pass")).submit();
         
+        try {
+            Thread.sleep(3000); 
+        } catch (InterruptedException e) {
+            e.printStackTrace();
+        }
     
         String pageTitle = driver.getTitle();
-        Assert.assertTrue(pageTitle.contains("Facebook"), "Login failed or page title mismatch!");
+        Assert.assertTrue(pageTitle.toLowerCase().contains("facebook"), 
+                "Login page mismatch! Current title: " + pageTitle);
     }
     @AfterMethod
     public void tearDown() {

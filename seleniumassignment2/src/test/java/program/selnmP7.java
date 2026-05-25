@@ -1,4 +1,4 @@
-package seleniumassignment.seleniumassignment2;
+package program;
 
 import org.openqa.selenium.By;                                       
 import org.openqa.selenium.WebDriver;

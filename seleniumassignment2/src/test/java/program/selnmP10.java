@@ -1,4 +1,4 @@
-package seleniumassignment.seleniumassignment2;
+package program;
 
 import java.util.List;
 
